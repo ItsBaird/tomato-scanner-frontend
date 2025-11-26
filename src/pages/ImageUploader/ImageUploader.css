@@ -1,0 +1,84 @@
+:root {
+  --primary-green: #2ECC71;
+  --dark-green: #145A32;
+  --light-bg: #F1F7F3;
+  --card-bg: #FFFFFF;
+  --text-dark: #2C3E50;
+  --accent-yellow: #F9E79F;
+  --border-radius: 12px;
+}
+
+/* Page */
+.page-wrap {
+  background: var(--light-bg);
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+}
+
+/* Left Panel */
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dark-green);
+}
+
+.form-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* Preview Panel */
+.preview-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.preview-img {
+  width: 100%;
+  border-radius: var(--border-radius);
+  margin-bottom: 12px;
+}
+
+.preview-placeholder {
+  width: 100%;
+  height: 240px;
+  background: #e8e8e8;
+  border-radius: var(--border-radius);
+}
+
+.file-name {
+  font-size: 14px;
+}
+
+/* Result */
+.result {
+  background: var(--accent-yellow);
+  border-radius: var(--border-radius);
+}
+
+/* Camera */
+.camera-feed {
+  width: 100%;
+  border-radius: var(--border-radius);
+}
+
+.hidden-canvas {
+  display: none;
+}
+.btn-cancel-camera{
+  background-color: #FF6347;
+}
+
+.btn-cancel-camera:hover{
+  background-color: #a43e2c !important;
+  color: #fff;
+}
+/* Fix for responsiveness */
+@media (max-width: 768px) {
+  .preview-card {
+    margin-top: 20px;
+  }
+}
