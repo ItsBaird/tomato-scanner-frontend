@@ -78,16 +78,19 @@ export default function ImageUploader() {
               <div className="row g-2 align-items-center mb-3">
                 {/* File Input */}
                 <div className="col-12 col-md-6">
-                  <input
-                    type="file"
-                    accept="image/*"
-                    className="form-control"
-                    onChange={(e) => {
-                      setImage(e.target.files[0]);
-                      setSource("upload"); // <-- ARCHIVO SUBIDO
-                    }}
-                  />
+                  <label className="custom-file-upload w-100">
+                    Choose File
+                    <input
+                      type="file"
+                      accept="image/*"
+                      onChange={(e) => {
+                        setImage(e.target.files[0]);
+                        setSource("upload");
+                      }}
+                    />
+                  </label>
                 </div>
+
 
                 {/* Model Select */}
                 <div className="col-12 col-md-6">

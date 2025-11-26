@@ -29,8 +29,14 @@ export default function History() {
 
     if (filterDate) {
       temp = temp.filter(item => {
-        const itemDate = new Date(item.date).toISOString().split("T")[0];
-        return itemDate === filterDate;
+        const d = new Date(item.date);
+
+        // Formato local YYYY-MM-DD
+        const local = new Date(d.getTime() - (d.getTimezoneOffset() * 60000))
+          .toISOString()
+          .split("T")[0];
+
+        return local === filterDate;
       });
     }
 

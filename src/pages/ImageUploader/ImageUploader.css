@@ -76,6 +76,22 @@
   background-color: #a43e2c !important;
   color: #fff;
 }
+
+.custom-file-upload {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 500;
+}
+
+.custom-file-upload input[type="file"] {
+  display: none; /* Oculta el input original */
+}
+
 /* Fix for responsiveness */
 @media (max-width: 768px) {
   .preview-card {
